@@ -1,5 +1,6 @@
 # CI/CD Tools and Practices Final Project Template
-
+ci-cd-final-project
+I was told to change and edit the readme so this is an edit
 This repository contains the template to be used for the Final Project for the Coursera course **CI/CD Tools and Practices**.
 
 ## Usage
